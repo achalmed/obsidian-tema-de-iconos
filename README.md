@@ -1,4 +1,8 @@
-# Tema de iconos
+---
+tipo: readme
+estado: activo
+---
+# obsidian-tema-de-iconos/ — Tema de iconos, el complemento que pone su icono a cada archivo y carpeta del explorador
 
 Complemento de Obsidian que aplica un **tema de iconos completo y automático** al explorador de archivos y a las
 pestañas, como Material Icon Theme en VS Code y Positron: cada archivo y carpeta recibe su icono por su nombre, su
