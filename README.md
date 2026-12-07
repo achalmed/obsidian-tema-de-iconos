@@ -8,6 +8,10 @@ Complemento de Obsidian que aplica un **tema de iconos completo y automático** 
 pestañas, como Material Icon Theme en VS Code y Positron: cada archivo y carpeta recibe su icono por su nombre, su
 extensión o el nombre de la carpeta, sin configurar nada uno por uno.
 
+![El explorador con sus iconos: cada carpeta y cada archivo del vault con su icono y su color: las carpetas de proyecto, las series numeradas de notas y los archivos Markdown, reconocidos por nombre y por carpeta](docs/capturas/explorador.png)
+
+Todas las capturas del proyecto, en [docs/capturas.md](docs/capturas.md).
+
 ## Colecciones
 
 | | |
